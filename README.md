@@ -2,7 +2,7 @@
    <img src="prev/main_app_icon.png" alt="" width="150px">
 </div>
 <h1 align="center">
- RecordMaster
+ Recorder
 </h1>
    <div  align="center">
       <img src="https://img.shields.io/github/license/PranshulGG/RecordMaster?style=for-the-badge&color=cba6f7&labelColor=302D41">
